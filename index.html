@@ -168,6 +168,23 @@
     .info-card p { color: var(--muted); line-height: 1.7; font-size: 13px; margin: 0; }
     .info-card a { color: var(--navy-2); font-weight: 750; font-size: 13px; }
     .info-actions { display: flex; justify-content: center; margin-top: 26px; }
+    .feedback-actions { display: flex; justify-content: center; margin-top: 25px; }
+    .feedback-button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      min-height: 46px; padding: 12px 22px; border-radius: 10px;
+      background: var(--gold); color: #14243a; text-decoration: none;
+      font-size: 13px; font-weight: 850; border: 1px solid var(--gold-dark);
+      transition: .2s ease;
+    }
+    .feedback-button:hover { background: #ffda48; transform: translateY(-2px); box-shadow: 0 9px 22px rgba(0,0,0,.12); }
+    .floating-feedback {
+      position: fixed; right: 22px; bottom: 22px; z-index: 30;
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 17px; border-radius: 999px; background: var(--gold);
+      color: #14243a; text-decoration: none; font-size: 13px; font-weight: 850;
+      box-shadow: 0 8px 25px rgba(7,27,58,.22);
+    }
+    .floating-feedback:hover { background: #ffda48; }
     footer { background: #04132b; color: #d7e2ef; padding: 25px max(5%, calc((100% - 1280px)/2)); display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
     footer p { font-size: 11px; color: #9fb0c6; margin: 0; }
     footer > a:last-child { font-size: 11px; text-decoration: none; color: #c7d5e6; }
@@ -210,6 +227,7 @@
       .about h2 { font-size: 25px; }
       .info-section { padding: 60px 6%; }
       footer { justify-content: center; text-align: center; }
+      .floating-feedback { right: 13px; bottom: 13px; padding: 11px 14px; font-size: 12px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -231,6 +249,7 @@
     <a href="#how" data-en="Getting Started" data-ur="استعمال کا طریقہ">Getting Started</a>
     <a href="#footer" data-en="About" data-ur="ہمارے بارے میں">About</a>
     <a href="#support" data-en="Support" data-ur="سپورٹ">Support</a>
+    <a href="#feedback" data-en="Feedback" data-ur="رائے دیں">Feedback</a>
     <button class="lang-btn" id="langBtn" type="button">اردو</button>
   </nav>
 </header>
@@ -336,6 +355,9 @@
       <p data-en="We are collecting feedback from SmartShop users to keep improving the product." data-ur="ہم اسمارٹ شاپ استعمال کرنے والوں کی آراء جمع کر رہے ہیں تاکہ سافٹ ویئر کو مزید بہتر بنایا جا سکے۔">We are collecting feedback from SmartShop users to keep improving the product.</p>
     </div>
     <p class="feedback-note" data-en="Have you used SmartShop POS? Share your honest experience with our support team. We will only publish feedback with your permission." data-ur="کیا آپ نے اسمارٹ شاپ POS استعمال کیا ہے؟ اپنی رائے ہماری سپورٹ ٹیم کے ساتھ شیئر کریں۔ آپ کی اجازت کے بغیر رائے شائع نہیں کی جائے گی۔">Have you used SmartShop POS? Share your honest experience with our support team. We will only publish feedback with your permission.</p>
+    <div class="feedback-actions">
+      <a class="feedback-button" href="https://wa.me/923249906026?text=SmartShop%20POS%20Feedback%3A%0A%0AMy%20feedback%3A%20" target="_blank" rel="noopener noreferrer" data-en="✍️ Send Your Feedback" data-ur="✍️ اپنی رائے بھیجیں">✍️ Send Your Feedback</a>
+    </div>
   </section>
 
   <section class="info-section" id="support">
@@ -357,6 +379,8 @@
     </div>
   </section>
 </main>
+
+<a class="floating-feedback" href="#feedback" aria-label="Go to SmartShop feedback section">✍️ Feedback</a>
 
 <footer id="footer">
   <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">🛒</span><span>SmartShop <b>POS</b><small>Shop Management System</small></span></a>
